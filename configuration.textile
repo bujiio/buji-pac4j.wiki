@@ -71,3 +71,5 @@ roles2.provider = $oauthProvider
 /protected/** = roles2[ROLE_USER]
 /shiro-oauth = oauthFilter
 /** = anon</code></pre>
+
+A demo is available at : "https://github.com/leleuj/scribe-up-shiro-demo":https://github.com/leleuj/scribe-up-shiro-demo.
