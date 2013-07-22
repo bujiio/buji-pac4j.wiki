@@ -1,4 +1,7 @@
-**What's new in version 1.1.0 :**
+**Version 1.2.0 :**
+- Based on pac4j 1.4.0 : add supports for OpenID, HTTP and CAS protocols
+
+**Version 1.1.0 :**
 - All providers have a CommonProfile
 - Multiple providers can be gathered in a ProvidersDefinition and share the same OAuth callback url
 
