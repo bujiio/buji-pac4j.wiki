@@ -1,3 +1,7 @@
+**Version 1.3.0**:
+- Split core and servlet
+- Update to pac4j 1.6.0 (new Google App Engine module, support for Yahoo with OpenID, Support for ORCiD / OAuth)
+
 **Version 1.2.3**:
 - Upgrade to Shiro 1.2.3
 - Add Bitbucket support
