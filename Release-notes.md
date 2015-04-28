@@ -1,3 +1,6 @@
+**Version 1.3.1**:
+- Update to pac4j v1.7 (new OpenID Connect and Strava supports)
+
 **Version 1.3.0**:
 - Split core and servlet
 - Update to pac4j 1.6.0 (new Google App Engine module, support for Yahoo with OpenID, Support for ORCiD / OAuth)
