@@ -1,5 +1,5 @@
 **Version 1.3.1**:
-- Update to pac4j v1.7 (new OpenID Connect and Strava supports)
+- Update to pac4j v1.7 (new OpenID Connect and Strava supports, removed Google OpenID support)
 
 **Version 1.3.0**:
 - Split core and servlet
