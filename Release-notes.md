@@ -1,3 +1,9 @@
+See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
+
+**Version 1.4.0**:
+- Upgrade to pac4j v1.8 (CAS v3 support, updated OpenID Connect and SAML supports...)
+- Update to Java 7, Shiro 1.2.4, Servlet 3
+
 **Version 1.3.1**:
 - Update to pac4j v1.7 (new OpenID Connect and Strava supports, removed Google OpenID support)
 
