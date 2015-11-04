@@ -1,1 +1,1 @@
-Welcome to the buji-oauth wiki!
+* [Release notes](https://github.com/bujiio/buji-pac4j/wiki/Release-notes)
