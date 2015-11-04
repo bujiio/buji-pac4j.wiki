@@ -1,5 +1,0 @@
-Once the OAuth support will be configured in the Shiro application, users will be able to authenticate at OAuth provider(s) like Facebook. After OAuth authentication, users will be authenticated in the Shiro application with specific principals.
-
-The PrincipalCollection of the Subject will be composed of :
-– first principal : the « typed id », which is the type of the profile + # + the identifier of the user, for example : FacebookProfile#00000001. In case of multiple OAuth providers, the type of the profile can be determined by _ProfileHelper.isTypedIdOf(typedId, FacebookProfile.class)_.
-– second principal : the complete user profile of the authenticated user, for example a FacebookProfile object. This profile contains all the attributes of the user retrieved from the OAuth provider.
