@@ -4,6 +4,7 @@ See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as w
 - Based on pac4j v1.9.1 (Java 8, Shiro 1.2.6, Servlet 3.1...)
 - Using all pac4j capabilities: clients, authorizers, matchers, `SecurityFilter`, `CallbackFilter`
 - Multi-profiles support
+- Merge buji-pac4j-core and buji-pac4j-servlet into a single buji-pac4j component
 
 **Version 1.4.0**:
 - Upgrade to pac4j v1.8.1 (Updated OAuth, CAS, SAML, OpenID Connect supports + customizable callback urls)
