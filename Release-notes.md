@@ -1,5 +1,8 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
+**Version 2.0.1**:
+- Fix serialization issues on `Pac4jPrincipal`
+
 **Version 2.0.0**:
 - Based on pac4j v1.9.1 (Java 8, Shiro 1.3.0, Servlet 3.1...)
 - Using all pac4j capabilities: clients, authorizers, matchers, `SecurityFilter`, `CallbackFilter`
