@@ -2,6 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 2.0.1**:
 - Fix serialization issues on `Pac4jPrincipal`
+- Upgrade to Shiro 1.3.1
 
 **Version 2.0.0**:
 - Based on pac4j v1.9.1 (Java 8, Shiro 1.3.0, Servlet 3.1...)
