@@ -1,5 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.0.2**:
+- Upgrade to Shiro 1.3.2
+- Upgrade to pac4j v1.9.2 (improved CAS, JWT and OpenID Connect supports)
+- Replace `ShiroContext` by `ShiroProfileManager`
+
 **Version 2.0.1**:
 - Fix serialization issues on `Pac4jPrincipal`
 - Upgrade to Shiro 1.3.1
