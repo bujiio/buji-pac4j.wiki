@@ -1,8 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**Version 2.0.4**:
+**Version 2.1.0-RC1**:
 - Proper session initialization for indirect clients
-- Upgrade to Scribe 1.4.0
+- Upgrade to Scribe 1.4.0-RC2
+- Upgrade to pac4j v1.9.5
 
 **Version 2.0.3**:
 - Upgrade to pac4j v1.9.4 (security fix)
