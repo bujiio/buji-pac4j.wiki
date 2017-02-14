@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.2.0**:
+- The `config`, `clients`, `pac4jRealm`, `pac4jSubjectFactory` and `callbackFilter` components are already available using the `Pac4jShiroIniEnvironment`
+
 **Version 2.1.0-RC1**:
 - Proper session initialization for indirect clients
 - Upgrade to Scribe 1.4.0-RC2
