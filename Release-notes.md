@@ -1,7 +1,7 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 2.2.0**:
-- The `config`, `clients`, `pac4jRealm`, `pac4jSubjectFactory` and `callbackFilter` components are available by default (if using the `shiro-servlet-plugin` dependency which automatically loads the `Pac4jIniEnvironment`)
+- The `config`, `clients`, `pac4jRealm`, `pac4jSubjectFactory` and `callbackFilter` components are available by default (they are automatically loaded thanks to the `Pac4jIniEnvironment` component)
 
 **Version 2.1.0-RC1**:
 - Proper session initialization for indirect clients
