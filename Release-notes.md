@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 3.0.0**:
+
+- Upgrade to pac4j v2.1.0
+
 **Version 2.2.0**:
 - The `config`, `clients`, `pac4jRealm`, `pac4jSubjectFactory` and `callbackFilter` components are available by default (they are automatically loaded thanks to the `Pac4jIniEnvironment` component)
 - Upgrade to Shiro v1.4.0 and pac4j v1.9.7
