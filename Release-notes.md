@@ -2,7 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 3.1.0**:
 
-- Optionally execute filters after the `CallbackFilter`
+- A custom `HttpActionAdapter` can be used on the callback endpoint
 - Upgrade to pac4j v2.2.1
 
 **Version 3.0.0**:
