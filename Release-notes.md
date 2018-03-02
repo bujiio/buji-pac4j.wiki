@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 3.2.0**:
+
+- Added specialized callback and security logics
+
 **Version 3.1.0**:
 
 - A custom `HttpActionAdapter` can be used on the callback endpoint
