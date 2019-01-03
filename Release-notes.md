@@ -1,8 +1,12 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 4.1.0**:
+
+- Upgraded to pac4j v3.4.0
+
 **Version 4.0.0**:
 
-- Upgraded to pac4j v3
+- Upgraded to pac4j v3.0
 - Properly handles the failure in Shiro login (by removing the pac4j identity)
 
 **Version 3.2.0**:
