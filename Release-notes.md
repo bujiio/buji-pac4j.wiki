@@ -1,5 +1,11 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 4.1.1**:
+
+- Upgraded to pac4j v3.7.0
+- Upgraded to Shiro v1.4.1
+- Fixed a bug on the session creation
+
 **Version 4.1.0**:
 
 - Upgraded to pac4j v3.4.0
