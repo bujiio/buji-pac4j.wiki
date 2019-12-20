@@ -17,7 +17,7 @@ googleOidClient = org.pac4j.oidc.client.GoogleOidcClient
 googleOidClient.configuration = $oidcConfig
 googleOidClient.authorizationGenerator = $roleAdminAuthGenerator
 
-saml2Config = org.pac4j.saml.client.SAML2ClientConfiguration
+saml2Config = org.pac4j.saml.config.SAML2Configuration
 saml2Config.keystorePath = resource:samlKeystore.jks
 saml2Config.keystorePassword = pac4j-demo-passwd
 saml2Config.privateKeyPassword = pac4j-demo-passwd
@@ -81,7 +81,7 @@ requireRoleAdmin.elements = ROLE_ADMIN
 
 customAuthorizer = org.pac4j.demo.shiro.CustomAuthorizer
 
-excludedPathMatcher = org.pac4j.core.matching.ExcludedPathMatcher
+excludedPathMatcher = org.pac4j.core.matching.matcher.PathMatcher
 excludedPathMatcher.excludePath = ^/facebook/notprotected\.jsp$
 
 config.authorizers = admin:$requireRoleAdmin,custom:$customAuthorizer
