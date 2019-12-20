@@ -22,10 +22,10 @@ FacebookProfile facebookProfile = (FacebookProfile) commonProfile;
 
 ### 2) Using the `ShiroProfileManager`
 
-You can also use the pac4j components: `ShiroProfileManager` and `J2EContext` to get the profile(s) of the authenticated user.
+You can also use the pac4j components: `ShiroProfileManager` and `JEEContext` to get the profile(s) of the authenticated user.
 
 ```java
-WebContext context = new J2EContext(request, response);
+WebContext context = new JEEContext(request, response);
 ProfileManager manager = new ProfileManager(context);
 List<CommonProfile> profiles = manager.getAll(true);
 ```
