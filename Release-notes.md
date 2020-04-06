@@ -2,7 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 5.0.0**:
 - Update to pac4j v4
-- Update to Shiro v1.5.0
+- Update to Shiro v1.5.2
 
 **Version 4.1.1**:
 
