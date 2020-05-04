@@ -3,6 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 **Version 5.0.1**:
 
 - Fix back-channel logout calls
+- Update to Shiro v1.5.3
 
 **Version 5.0.0**:
 
