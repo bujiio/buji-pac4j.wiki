@@ -1,6 +1,6 @@
-You need to define the authentication mechanisms (`Client`) and authorization checks (`Authorizer`) you want.
+You need to define the security configuration (authentication and authorization mechanisms) in a `Config` component.
 
-The configuration (`org.pac4j.core.config.Config`) contains all the clients and authorizers required by the application to handle security.
+**>> Read the [documentation](http://www.pac4j.org/docs/config.html) of the `Config` component**.
 
 It must be defined in your `shiro.ini` file:
 
@@ -33,27 +33,7 @@ facebookClient = org.pac4j.oauth.client.FacebookClient
 facebookClient.key = 145278422258960
 facebookClient.secret = be21409ba8f39b5dae2a7de525484da8
 
-twitterClient = org.pac4j.oauth.client.TwitterClient
-twitterClient.key = CoxUiYwQOSFDReZYdjigBA
-twitterClient.secret = 2kAzunH5Btc4gRSaMr7D7MkyoJ5u1VzbOOzE8rBofs
-
-simpleAuthenticator = org.pac4j.http.credentials.authenticator.test.SimpleTestUsernamePasswordAuthenticator
-
-formClient = org.pac4j.http.client.indirect.FormClient
-formClient.loginUrl = http://localhost:8080/loginForm.jsp
-formClient.authenticator = $simpleAuthenticator
-
-indirectBasicAuthClient = org.pac4j.http.client.indirect.IndirectBasicAuthClient
-indirectBasicAuthClient.authenticator = $simpleAuthenticator
-
-casConfig = org.pac4j.cas.config.CasConfiguration
-casConfig.loginUrl = https://casserverpac4j.herokuapp.com/login
-casClient = org.pac4j.cas.client.CasClient
-casClient.configuration = $casConfig
-
-vkClient = org.pac4j.oauth.client.VkClient
-vkClient.key = 4224582
-vkClient.secret = nDc4IHTqu8ioFMkHKifq
+...
 
 signingConfig = org.pac4j.jwt.config.signature.SecretSignatureConfiguration
 signingConfig.secret = 12345678901234567890123456789012
@@ -79,8 +59,6 @@ clients.clients = $googleOidClient,$facebookClient,$twitterClient,$formClient,$i
 requireRoleAdmin = org.pac4j.core.authorization.authorizer.RequireAnyRoleAuthorizer
 requireRoleAdmin.elements = ROLE_ADMIN
 
-customAuthorizer = org.pac4j.demo.shiro.CustomAuthorizer
-
 excludedPathMatcher = org.pac4j.core.matching.matcher.PathMatcher
 excludedPathMatcher.excludePath = ^/facebook/notprotected\.jsp$
 
@@ -88,8 +66,4 @@ config.authorizers = admin:$requireRoleAdmin,custom:$customAuthorizer
 config.matchers = excludedPath:$excludedPathMatcher
 ```
 
-The `clients` and `config` components are available by default (they are automatically loaded thanks to the `Pac4jIniEnvironment` component).
-
-`http://localhost:8080/callback` is the url of the callback endpoint, which is only necessary for indirect clients.
-
-Notice that you can define specific [matchers](http://www.pac4j.org/docs/matchers.html) via the `matchers` map.
+See a [full example here](https://github.com/pac4j/buji-pac4j-demo/blob/master/src/main/resources/shiro.ini).
