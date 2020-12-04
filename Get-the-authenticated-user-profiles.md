@@ -9,25 +9,22 @@ final PrincipalCollection principals = SecurityUtils.getSubject().getPrincipals(
 if (principals != null) {
     final Pac4jPrincipal principal = principals.oneByType(Pac4jPrincipal.class);
     if (principal != null) {
-        CommonProfile profile = principal.getProfile();
+        UserProfile profile = principal.getProfile();
     }
 }
 ```
 
-The retrieved profile is at least a `CommonProfile`, from which you can retrieve the most common attributes that all profiles share. But you can also cast the user profile to the appropriate profile according to the provider used for authentication. For example, after a Facebook authentication:
-
-```java
-FacebookProfile facebookProfile = (FacebookProfile) commonProfile;
-```
 
 ### 2) Using the `ShiroProfileManager`
 
-You can also use the pac4j components: `ShiroProfileManager` and `JEEContext` to get the profile(s) of the authenticated user.
+Alternatively, you can get the profile of the authenticated user using the `ShiroProfileManager` (which inherits from the `ProfileManager`).
+
+**>> Read the [documentation](http://www.pac4j.org/docs/profile-manager.html) of the `ProfileManager` component**.
+
+Example:
 
 ```java
 WebContext context = new JEEContext(request, response);
-ProfileManager manager = new ProfileManager(context);
-List<CommonProfile> profiles = manager.getAll(true);
+ShiroProfileManager manager = new ShiroProfileManager(context);
+List<UserProfile> profiles = manager.getProfiles();
 ```
-
-Using the `true` value means that the profiles will be retrieved from the web session (web applications) while `false` means that the profiles will be retrieved from the current HTTP request (web services).
