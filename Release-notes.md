@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 7.0.0**:
+- Update to pac4j v5.4 (pulls `pac4j-javaee`)
+
 **Version 6.1.0**:
 - Update to pac4j v5.2 (pulls `pac4j-jee`)
 - Update to Shiro v1.8.0
