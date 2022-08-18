@@ -1,3 +1,9 @@
+### -> 8.x
+
+The JEE filters (`io.buji.pac4j.filter.*Filter`) have been removed and the security components of the pac4j security library (for example: [javaee-pac4j](https://github.com/pac4j/jee-pac4j)) must be used instead.
+
+The callback endpoint and the bridge must be explicitly defined.
+
 ### -> 7.x
 
 The `pac4j-javaee` artifact is pulled instead of the `pac4j-jee` artifact: JEE components are now in the `org.pac4j.jee` package.
