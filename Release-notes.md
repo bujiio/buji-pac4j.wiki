@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 8.0.0**:
+- `buji-pac4j` is now only a bridge which must be used with a pac4j security library (for example: `javaee-pac4j`)
+
 **Version 7.0.0**:
 - Update to pac4j v5.4 (pulls `pac4j-javaee`)
 - Update to Shiro v1.9.0
