@@ -2,6 +2,8 @@
 
 Version 6 of pac4j is now required.
 
+Permissions are now handled via pac4j user attributes. `profile.addPermission("PERM1");` is replaced by `profile.addAttribute(Pac4jRealm.SHIRO_PERMISSIONS, Arrays.asList("PERM1"));`.
+
 ### -> 8.x
 
 The JEE filters (`io.buji.pac4j.filter.*Filter`) have been removed and the security components of the pac4j security library (for example: [javaee-pac4j](https://github.com/pac4j/jee-pac4j) ands its `org.pac4j.jee.filter.*Filter`) must be used instead.
