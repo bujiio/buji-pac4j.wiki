@@ -3,6 +3,9 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 **Version 9.0.0**:
 - Update to pac4j v6
 
+**Version 8.1.0**:
+- The `toString` method of the `Pac4jPrincipal` now returns the name
+
 **Version 8.0.0**:
 - `buji-pac4j` is now only a bridge which must be used with a pac4j security library (for example: `javaee-pac4j`)
 
