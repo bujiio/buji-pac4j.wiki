@@ -1,10 +1,16 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 9.0.2**:
+- Fix a bug when interacting with other realms
+
 **Version 9.0.1**:
 - Removed the useless `Pac4jReflectionBuilder`
 
 **Version 9.0.0**:
 - Update to pac4j v6
+
+**Version 8.1.1**:
+- Fix a bug when interacting with other realms
 
 **Version 8.1.0**:
 - The `toString` method of the `Pac4jPrincipal` now returns the name
