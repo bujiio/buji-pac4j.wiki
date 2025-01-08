@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 9.1.0**:
+- Upgrade to Shiro v2.0.2
+
 **Version 9.0.2**:
 - Fix a bug when interacting with other realms
 
