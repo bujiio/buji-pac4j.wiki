@@ -1,8 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 9.1.2**:
+- Only re-login for a different user (or different authentication level) to cope with the new behavior in Shiro v2.2.1 (sessionID renewal)
+
 **Version 9.1.1**:
 - Rework OSGi packaging
-- Only re-login for a different user (or different authentication level) to cope with the new behavior in Shiro v2.2.1 (sessionID renewal)
 
 **Version 9.1.0**:
 - Upgrade to Shiro v2.0.2
