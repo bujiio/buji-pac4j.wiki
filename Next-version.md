@@ -1,4 +1,4 @@
-The next version 9.1.3-SNAPSHOT is under development.
+The next versions 9.1.3-SNAPSHOT (Shiro 2) / 10.0.0-SNAPSHOT (Shiro 3) are under development.
 
 Maven artifacts are built via Github Actions and available in the Central Portal Snapshots repository. This repository must be added in the Maven `pom.xml` file for example:
 
