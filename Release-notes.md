@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 10.0.0**:
+- Update to Shiro v3 and `pac4j-jakartaee``
+
 **Version 9.1.2**:
 - Only re-login for a different user (or different authentication level) to cope with the new behavior in Shiro v2.2.1 (sessionID renewal)
 
