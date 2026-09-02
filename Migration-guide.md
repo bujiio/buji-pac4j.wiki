@@ -1,3 +1,7 @@
+### -> 10.x
+
+The library is now based on JakartaEE and must be used `jakartaee-pac4j` if need be.
+
 ### -> 9.x
 
 Version 6 of pac4j is now required.
