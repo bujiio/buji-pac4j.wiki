@@ -2,12 +2,8 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 **Version 10.0.1**:
 - Update to pac4j v6.5.9
-- `Pac4jRealm`: the authentication cache is disabled and the authorization cache is keyed by a per-login identifier and cleared on a new login or on a profiles renewal
-- `Pac4jRealm`: the `SHIRO_PERMISSIONS` attribute accepts a collection, an array or a single value, of `String` or Shiro `Permission`; the profile identifier is used as the principal name when the `principalNameAttribute` is missing
-- `Pac4jPrincipal`: `equals`/`hashCode` are now based on a per-login identifier (so a new login is always saved in the session); sessions serialized by v10.0.0 are still readable
-- `Pac4jSubjectFactory`: a remembered pac4j login no longer inherits the authenticated state of the previous session; the session creation setting is respected
-- `ShiroSessionStore`: no session is created to remove a value or to destroy a session; session values are no longer logged
-- `ShiroHelper`/`ShiroProfileManager`: the Shiro subject is logged out when the pac4j profiles are removed; failures during save/remove are properly cleaned up
+- Security hardening: new login always saved in the session, authorization cache cleared on login or profiles renewal, remember-me no longer inherits the previous authenticated state
+- The `SHIRO_PERMISSIONS` attribute also accepts Shiro `Permission` objects
 
 **Version 10.0.0**:
 - Update to Shiro v3 and `pac4j-jakartaee`
