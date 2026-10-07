@@ -2,7 +2,7 @@
 
 The library is now based on JakartaEE and must be used with `jakartaee-pac4j` if need be.
 
-Since v10.0.1, `Pac4jPrincipal.equals`/`hashCode` are based on a per-login identifier and no longer on the profiles. The `Pac4jRealm.SHIRO_PERMISSIONS` attribute can also hold Shiro `Permission` objects.
+Since v10.0.1, `Pac4jPrincipal.equals` compares logins, not profiles.
 
 ### -> 9.x
 
